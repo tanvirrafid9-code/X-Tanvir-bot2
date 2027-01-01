@@ -1,0 +1,46 @@
+{
+  "120363428116382295@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363428258085892@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363430328694152@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363428388770038@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363426257932161@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363426369772278@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363430691714937@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363407244083776@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363428010381338@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363412092026940@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363429643330842@g.us": {
+    "enabled": true,
+    "action": "warn"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "120363428258085892@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363430328694152@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363431012279413@g.us": {
+    "enabled": true,
+    "action": "warn7"
+  },
+  "120363412092026940@g.us": {
+    "enabled": true,
+    "action": "delete"
+  }
+}
